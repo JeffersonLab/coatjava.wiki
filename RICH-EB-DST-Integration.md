@@ -7,7 +7,7 @@ The event builder performs 4 main tasks:
 RICH integration must happen somewhere between #1 and #3.  That requires passing specific data between the RICH and EB packages, and identifying that data is key.  What's that data?
 
 Inputs:
-1.  particles, i.e., tracks and associated hits from all (non-RICH) detectors
+1.  EB particles, i.e., tracks and associated hits from all (non-RICH) detectors
 2.  `RICH::tdc` bank
 3.  event vertex and start time (?)
 
