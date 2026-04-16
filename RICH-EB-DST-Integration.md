@@ -1,4 +1,4 @@
-The event builder (EB) performs 4 main tasks:
+The event builder (EB) performs four main tasks:
 1. Read and organize all the detector information from upstream services
 1. Associate tracks and detector responses into particle objects
 1. Perform a particle identification scheme on those particle objects
