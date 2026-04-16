@@ -12,5 +12,5 @@ Inputs:
 3.  Event vertex and start time (?)
 
 Outputs:
-1.  A PID metric for each particle
+1.  A PID metric for each particle (and hypothesis?)
 2.  The associated responses for the `REC::Cherenkov` bank
