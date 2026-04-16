@@ -2,7 +2,7 @@ The event builder (EB) performs 4 main tasks:
 1. Read and organize all the detector information from upstream services
 1. Associate tracks and detector responses into particle objects
 1. Perform a particle identification scheme on those particle objects
-1. Export those particles and their associated detector responses in DST banks
+1. Export those particles and their associated detector responses to DST banks
 
 _RICH integration must happen somewhere between #1 and #3.  That requires passing specific data between the RICH and EB packages, and identifying that data is key._
 
