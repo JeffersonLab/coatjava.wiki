@@ -28,4 +28,4 @@ _Integrating the RICH requires passing specific information between software pac
 
 ### Notes
 *  RICH is in only 1 or 2 sectors of CLAS, depending on the year
-*  So, simple data analysis may warrant some kind of PID masking option
+*  So, simple data analysis may warrant some kind of PID (masking) option
