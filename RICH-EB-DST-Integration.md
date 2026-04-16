@@ -21,6 +21,10 @@ _Integrating the RICH requires passing specific information between software pac
 *  PID metric for the relevant particles
     - multiple hypotheses?
 
+### Potential Interfaces
+* `List<CherenkovResponse> getHits(List<DetectorParticle> p, DataBank RICH::hits);`
+* 
+
 ### Notes
 *  RICH is in only 1 or 2 sectors of CLAS, depending on the year
 *  So, simple data analysis may warrant some kind of PID masking option
