@@ -10,7 +10,7 @@ Inputs:
 1.  EB particles as `org.jlab.clas.detector.DetectorParticle` objects 
     - These contain tracks and associated hits from all detectors (except RICH currently)
     - The source code for those classes is in [common-tools/clas-reco/detector](https://github.com/JeffersonLab/coatjava/tree/development/common-tools/clas-reco/src/main/java/org/jlab/clas/detector)
-    - _RICH software currently reads bank EB outputs as inputs, like `REC::Particle`_
+    - _RICH software currently reads bank EB outputs as inputs, like_ `REC::Particle`
 2.  The `RICH::tdc` bank
 3.  Event vertex and start time (?)
 
