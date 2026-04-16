@@ -23,7 +23,7 @@ _Integrating the RICH requires passing specific information between software pac
 
 ### Potential Interfaces
 * `List<List<CherenkovResponse>> getHits(List<DetectorParticle> p, DataBank RICH::hits);`
-* Matrix getLikelihood(DetectorParticle p);
+* `Matrix getLikelihood(DetectorParticle p);`
 
 ### Notes
 *  RICH is in only 1 or 2 sectors of CLAS, depending on the year
