@@ -8,7 +8,7 @@ _Integrating the RICH requires passing specific information between software pac
 
 ### Inputs
 *  EB particles
-    - as `org.jlab.clas.detector.DetectorParticle` objects (see [common-tools/clas-reco/detector](https://github.com/JeffersonLab/coatjava/tree/development/common-tools/clas-reco/src/main/java/org/jlab/clas/detector))
+    - as `org.jlab.clas.detector.DetectorParticle` objects from [common-tools/clas-reco/detector](https://github.com/JeffersonLab/coatjava/tree/development/common-tools/clas-reco/src/main/java/org/jlab/clas/detector)
     - these contain tracks and associated hits from all detectors (except RICH currently)
     - _RICH software currently reads bank EB outputs as inputs, like_ `REC::Particle`
 *  The `RICH::tdc` bank
