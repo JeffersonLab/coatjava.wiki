@@ -7,15 +7,17 @@ The event builder (EB) performs 4 main tasks:
 _Integration the RICH into EB requires passing specific information between their software packages, and identifying that data is key._
 
 ### Inputs
-1.  EB particles as `org.jlab.clas.detector.DetectorParticle` objects 
-    - These contain tracks and associated hits from all detectors (except RICH currently)
-    - The source code for those classes is in [common-tools/clas-reco/detector](https://github.com/JeffersonLab/coatjava/tree/development/common-tools/clas-reco/src/main/java/org/jlab/clas/detector)
+1.  EB particles
+    - as `org.jlab.clas.detector.DetectorParticle` objects 
+    - these contain tracks and associated hits from all detectors (except RICH currently)
+    - the source code for those classes is in [common-tools/clas-reco/detector](https://github.com/JeffersonLab/coatjava/tree/development/common-tools/clas-reco/src/main/java/org/jlab/clas/detector)
     - _RICH software currently reads bank EB outputs as inputs, like_ `REC::Particle`
 1.  The `RICH::tdc` bank
 1.  Event vertex and start time?
 
 ### Outputs
-1.  RICH detector responses associations for the relevant particles, as `org.jlab.clas.detector.CherenkovResponse` objects
+1.  RICH detector responses associations for the relevant particles
+    - as `org.jlab.clas.detector.CherenkovResponse` objects
     - for the `REC::Cherenkov` bank, or its future upgrade
 1.  PID metric for the relevant particles
     - multiple hypotheses?
