@@ -21,5 +21,5 @@ _Integration the RICH into EB requires passing specific information between thei
     - multiple hypotheses?
 
 ### Notes
-1.  RICH is in only 1 or 2 sectors of CLAS, depending on the year.
-1.  Simple data analysis may warrant some PID masking options
+1.  RICH is in only 1 or 2 sectors of CLAS, depending on the year
+1.  Simple data analysis may warrant some kind of PID masking option
