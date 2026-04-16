@@ -4,7 +4,7 @@ The event builder (EB) performs four main tasks:
 1. Perform a particle identification scheme on those particle objects
 1. Write those particles and their associated detector responses to DST banks
 
-_Integration the RICH requires passing specific information between software packages, and identifying that data is key._
+_Integrating the RICH requires passing specific information between software packages, and identifying that data is key._
 
 ### Inputs
 *  EB particles
